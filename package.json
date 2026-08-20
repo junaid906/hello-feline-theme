@@ -1,0 +1,26 @@
+{
+  "name": "hello-kitty-for-bebbeh",
+  "displayName": "Hello Kitty for Bebbeh",
+  "description": "Hi babe, this is a theme I made for you! I hope you like it and you are a cutie pie! You got this gurl!",
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.133.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Hello Kitty Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Hello-Kitty-Dark-color-theme.json"
+      },
+      {
+        "label": "Hello Kitty Light",
+        "uiTheme": "vs",
+        "path": "./themes/Hello-Kitty-Light-color-theme.json"
+      }
+    ]
+  }
+}
